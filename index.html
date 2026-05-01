@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Sedchool</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SUPABASE -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login-screen" class="login-screen">
+  <div class="login-box">
+    <h2 id="title">Sedchool</h2>
+
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Senha">
+
+    <button onclick="handleAuth()">Entrar</button>
+
+    <p onclick="toggleForm()" id="toggle">
+      Não tens conta? Registar
+    </p>
+  </div>
+  </div>
+
+
+
+  <button onclick="toggleDark()" class="dark-btn">🌙</button>
+</header>
+
+
+<header class="header">
+  <h1>Sedchool</h1>
+  <button onclick="toggleDark()" class="dark-btn">🌙</button>
+</header>
+
+<nav class="menu">
+  <button onclick="show('inicio')" class="active">Início</button>
+  <button onclick="show('avisos')">Avisos</button>
+  <button onclick="show('horarios')">Horários</button>
+  <button onclick="show('ranking')">Ranking</button>
+  <button onclick="show('livros')">Livros</button>
+  <button onclick="show('sobre')">Sobre</button>
+</nav>
+
+<main>
+
+<section id="inicio" class="page active">
+  <h2>Bem-vindo à Sedchool</h2>
+  <p>Plataforma escolar moderna sedchool</p>
+
+  <div class="cards">
+
+    <div class="card-small" onclick="show('avisos', this)">
+        <span>📢</span>
+        <p>Aviso</p>
+    </div>
+
+    <div class="card-small" onclick="show('horarios', this)">
+        <span>⏰</span>
+        <p>Horários</p>
+    </div>
+
+    <div class="card-small" onclick="show('ranking', this)">
+        <span>🏆</span>
+        <p>Ranking</p>
+    </div>
+
+    <!-- -->
+    <div class="card-small" onclick="show('livros', this)">
+        <span>📚</span>
+        <p>Livros</p>
+    </div>
+
+</div>
+
+</section>
+
+<section id="avisos" class="page">
+  <h2>📢 Avisos</h2>
+
+  <div class="alert">
+    <h3>Início do 3º Trimestre</h3>
+    <p>As aulas começam na próxima segunda-feira.</p>
+  </div>
+
+  <div class="alert">
+    <h3>Reunião de Pais</h3>
+    <p>Dia 5 de Abril às 8h.</p>
+  </div>
+</section>
+
+<section id="horarios" class="page">
+  <h2>⏰ Horário</h2>
+
+  <table>
+    <tr>
+     
+      <th>Segunda</th>
+      <th>Terça</th>
+      <th>Quarta</th>
+      <th>Quinta</th>
+      <th>sexta</th>
+    </tr>
+
+    <td>
+      Matemática<br>
+      Português<br>
+      Física<br>
+      Química
+    </td>
+
+    <th>curso t.i</th>
+  </table>
+  <table>
+    <tr>
+      <th>Curso FINANÇAS</th>
+      <th>Segunda</th>
+      <th>Terça</th>
+      <th>Quarta</th>
+      <th>Quinta</th>
+      <th>sexta</th>
+    </tr>
+
+    <tr>
+      <td>07:30</td>
+      <td>Matemática</td>
+      <td>Português</td>
+      <td>Física</td>
+      <td>Química</td>
+    </tr>
+
+    <tr>
+      <td>09:00</td>
+      <td>Português</td>
+      <td>Matemática</td>
+      <td>Informática</td>
+      <td>Física</td>
+    </tr>
+  </table>
+</section>
+
+<section id="ranking" class="page">
+  <h2>🏆 Ranking</h2>
+  <ul class="ranking">
+    <li>1ªJoão - 18 valores</li>
+    <li>2ª Maria - 17 valores</li>
+    <li>3ª Carlos - 16 valores</li>
+  </ul>
+</section>
+<!-- NOVA -->
+<section id="livros" class="page">
+  <h2>📚 Livros</h2>
+  <p>Aqui vão seus livros</p>
+</section>
+
+<section id="sobre" class="page">
+  <h2>Sobre</h2>
+  <p>Criado por Bonifácio Almeida Martins</p>
+  <p>Do curso T.I 10ªclasse, sedchool educar é um acto de amor</p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Sedchool
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
